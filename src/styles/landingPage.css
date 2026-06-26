@@ -1,3 +1,6 @@
+@import './common.css';
+@import './components/footer.css';
+
 .navbar {
     display: flex;
     justify-content: space-between;
