@@ -10,25 +10,25 @@ function Header() {
             <nav className='navbar'>
                 <h2>ShopSmart</h2>
                 <div className="navbar__actions">
-                <TextField
-                    id="search-input"
-                    placeholder="Search"
-                    variant="outlined"
-                    slotProps={{
-                    input: {
-                        startAdornment: (
-                        <InputAdornment position="start">
-                            <SearchIcon />
-                        </InputAdornment>
-                        ),
-                    },
-                    }}
-                    sx={{ backgroundColor: '#2a2a2e'}}
-                />
-                {/* TODO: Add FAB or button when integrating click handler for below actions */}
-                <ShoppingCartIcon sx={{ marginLeft: '8px' }} />
-                <PersonIcon sx={{ marginLeft: '8px' }}  />
-                <ListIcon sx={{ marginLeft: '8px' }}  />
+                    <TextField
+                        id="search-input"
+                        placeholder="Search"
+                        variant="outlined"
+                        slotProps={{
+                        input: {
+                            startAdornment: (
+                            <InputAdornment position="start">
+                                <SearchIcon />
+                            </InputAdornment>
+                            ),
+                        },
+                        }}
+                        sx={{ backgroundColor: '#2a2a2e'}}
+                    />
+                    {/* TODO: Add FAB or button when integrating click handler for below actions */}
+                    <ShoppingCartIcon sx={{ marginLeft: '8px' }} />
+                    <PersonIcon sx={{ marginLeft: '8px' }}  />
+                    <ListIcon sx={{ marginLeft: '8px' }}  />
                 </div>
             </nav>
         </>
